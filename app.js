@@ -33,13 +33,30 @@ const ativar = (i) => { atual = i; sols.forEach((s, k) => s.classList.toggle("at
 sols.forEach((s, i) => { s.addEventListener("mouseenter", () => { pausa = true; ativar(i); }); s.addEventListener("click", () => ativar(i)); });
 acordeao.addEventListener("mouseleave", () => { pausa = false; });
 const celular = window.matchMedia("(max-width: 900px)");
-if (celular.matches) {
-  // abre o card que está passando pelo meio da tela
-  const obsSol = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) ativar(sols.indexOf(e.target)); }), { rootMargin: "-42% 0px -42% 0px", threshold: 0 });
-  sols.forEach((s) => obsSol.observe(s));
-} else {
-  setInterval(() => { if (!pausa) ativar((atual + 1) % sols.length); }, 4500);
-}
+let girando = null;
+const pelaRolagem = () => {
+  // abre o último card cujo topo já passou de 60% da altura da tela
+  const linha = window.innerHeight * 0.6;
+  let idx = 0;
+  sols.forEach((s, i) => { if (s.getBoundingClientRect().top < linha) idx = i; });
+  if (idx !== atual) ativar(idx);
+};
+let pedido = false;
+const aoRolarSol = () => pelaRolagem();
+const modo = () => {
+  if (celular.matches) {
+    clearInterval(girando); girando = null;
+    window.addEventListener("scroll", aoRolarSol, { passive: true });
+    window.addEventListener("touchmove", aoRolarSol, { passive: true });
+    pelaRolagem();
+  } else {
+    window.removeEventListener("scroll", aoRolarSol);
+    window.removeEventListener("touchmove", aoRolarSol);
+    if (!girando) girando = setInterval(() => { if (!pausa) ativar((atual + 1) % sols.length); }, 4500);
+  }
+};
+celular.addEventListener("change", modo);
+modo();
 
 // ── equipamentos médicos (ícones desenhados) ──
 const EQUIP = [

@@ -361,3 +361,22 @@ p, li, .loja-info span { text-wrap: pretty; }
 }
 @media (max-width: 900px) { .hero h1 { font-size: 29px; line-height: 1.15; } }
 .contato-foto { display: none; }
+
+/* card das frentes (mesmo formato do bloco azul) */
+.ci-frentes::before { background: linear-gradient(180deg, rgba(11, 37, 80, .82), rgba(11, 37, 80, .95)); }
+.ci-frentes .ci-ico { width: 40px; height: 40px; animation: none; }
+.frentes { list-style: none; display: grid; gap: 10px; margin-top: 18px; position: relative; z-index: 2; }
+.frentes li { display: flex; align-items: center; gap: 12px; font-family: var(--titulo); font-weight: 700; font-size: 16.5px; }
+.frentes svg { width: 30px; height: 30px; padding: 6px; background: rgba(255, 255, 255, .14); fill: none; stroke: #fff; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: 0 0 auto; }
+.ci-frentes p { margin-top: auto; }
+
+/* soluções no celular: todos com a mesma altura, abre pela rolagem */
+@media (max-width: 900px) {
+  .acordeao { gap: 12px; }
+  .sol, .sol.ativo { flex: none !important; flex-direction: column !important; height: 300px; min-height: 0 !important; }
+  .sol .sol-foto { position: absolute; inset: 0 0 auto 0; width: 100% !important; height: 58% !important; transition: height .55s cubic-bezier(.2, .8, .2, 1); }
+  .sol .sol-corpo { margin-top: auto; background: #fff; transition: background .4s, color .4s; }
+  .sol.ativo .sol-foto { height: 100% !important; }
+  .sol.ativo .sol-corpo { background: transparent; color: #fff; }
+  .sol.ativo p { max-height: 160px; }
+}
