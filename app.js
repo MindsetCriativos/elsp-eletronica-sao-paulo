@@ -81,6 +81,7 @@ const contar = (el) => {
   const fim = +el.dataset.conta, ini = +(el.dataset.de || 0), t0 = performance.now(), dur = 1600;
   const passo = (t) => { const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3); el.textContent = Math.round(ini + (fim - ini) * e); if (p < 1) requestAnimationFrame(passo); };
   requestAnimationFrame(passo);
+  setTimeout(() => { el.textContent = fim; }, dur + 150); // garante o valor final mesmo com a aba em segundo plano
 };
 setTimeout(() => document.querySelectorAll("[data-conta]").forEach(contar), 400);
 
