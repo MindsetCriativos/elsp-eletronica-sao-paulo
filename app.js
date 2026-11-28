@@ -1,6 +1,6 @@
 // ELSP Eletrônica São Paulo — interações do site
 // Número do WhatsApp: só números, com 55 + DDD (ex.: "5511999999999"). Vazio = o WhatsApp abre pra escolher o contato.
-const WHATSAPP = "";
+const WHATSAPP = "5519981280141";
 
 const linkZap = (texto) => (WHATSAPP ? `https://wa.me/${WHATSAPP}` : "https://wa.me/") + (texto ? `?text=${encodeURIComponent(texto)}` : "");
 
