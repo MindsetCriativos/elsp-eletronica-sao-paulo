@@ -32,7 +32,14 @@ let atual = 0, pausa = false;
 const ativar = (i) => { atual = i; sols.forEach((s, k) => s.classList.toggle("ativo", k === i)); };
 sols.forEach((s, i) => { s.addEventListener("mouseenter", () => { pausa = true; ativar(i); }); s.addEventListener("click", () => ativar(i)); });
 acordeao.addEventListener("mouseleave", () => { pausa = false; });
-setInterval(() => { if (!pausa) ativar((atual + 1) % sols.length); }, 4500);
+const celular = window.matchMedia("(max-width: 900px)");
+if (celular.matches) {
+  // abre o card que está passando pelo meio da tela
+  const obsSol = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) ativar(sols.indexOf(e.target)); }), { rootMargin: "-42% 0px -42% 0px", threshold: 0 });
+  sols.forEach((s) => obsSol.observe(s));
+} else {
+  setInterval(() => { if (!pausa) ativar((atual + 1) % sols.length); }, 4500);
+}
 
 // ── equipamentos médicos (ícones desenhados) ──
 const EQUIP = [

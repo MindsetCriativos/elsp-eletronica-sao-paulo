@@ -326,3 +326,38 @@ img { display: block; max-width: 100%; }
 .logo-novo { flex-wrap: nowrap; }
 .rodape-logo .logo-atomo { height: 58px; } .rodape-logo .logo-texto { height: 48px; }
 .rodape-col .logo-novo { display: flex !important; margin: 0 !important; }
+
+/* ── textos sem palavra sozinha na última linha ── */
+h1, h2, h3, summary, .marca span, .melhores p { text-wrap: balance; }
+p, li, .loja-info span { text-wrap: pretty; }
+.so-cel { display: none; }
+
+/* ── contato organizado ── */
+.contato-lista { gap: 12px; }
+.contato-lista li { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: center; padding: 12px 14px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .12); }
+.cl-ic { width: 44px; height: 44px; display: grid; place-items: center; background: rgba(255, 255, 255, .12); color: #fff; }
+.cl-ic svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.contato-lista small { display: block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .6); margin-bottom: 2px; }
+.contato-lista a { text-decoration: none !important; font-size: 16px; font-weight: 600; line-height: 1.4; color: #fff; overflow-wrap: anywhere; }
+.contato-lista a:hover { text-decoration: underline !important; }
+
+/* ── celular ── */
+@media (max-width: 900px) {
+  .contato { padding: 64px 20px !important; }
+  .contato-logo .logo-atomo { height: 70px; } .contato-logo .logo-texto { height: 58px; }
+  .form { box-shadow: none !important; padding: 26px 20px; }
+  .rodape { grid-template-columns: 1fr !important; padding: 56px 20px 24px; gap: 30px; }
+  .rodape-col a, .rodape-col span { overflow-wrap: anywhere; }
+  .loja-info { padding: 22px 20px; }
+  .loja-info a { overflow-wrap: anywhere; }
+  .so-cel { display: inline; }
+  .melhores p { font-size: 13px; line-height: 1.5; }
+  .sol { transition: flex .5s ease, min-height .5s ease; }
+}
+@media (max-width: 400px) {
+  .contato-lista li { grid-template-columns: 40px 1fr; gap: 12px; padding: 10px 12px; }
+  .cl-ic { width: 40px; height: 40px; }
+  .contato-lista a { font-size: 15px; }
+}
+@media (max-width: 900px) { .hero h1 { font-size: 29px; line-height: 1.15; } }
+.contato-foto { display: none; }
