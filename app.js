@@ -5,7 +5,7 @@ const WHATSAPP = "5519981280141";
 const linkZap = (texto) => (WHATSAPP ? `https://wa.me/${WHATSAPP}` : "https://wa.me/") + (texto ? `?text=${encodeURIComponent(texto)}` : "");
 
 // ── logo: copia a do topo para o contato e o rodapé ──
-const logo = document.querySelector(".logo-img");
+const logo = document.querySelector(".logo-novo");
 ["contatoLogo", "rodapeLogo"].forEach((id) => document.getElementById(id).appendChild(logo.cloneNode(true)));
 
 // ── faixa de fotos (duplicada pra rolar sem emenda) ──

@@ -273,3 +273,56 @@ img { display: block; max-width: 100%; }
 /* mapa */
 .mapa { width: 100%; height: 240px; border: 0; margin-top: 28px; filter: grayscale(.2); box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
 .contato-lista a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* logo nova: átomo girando + escrita */
+.logo-novo { display: flex; align-items: center; gap: 10px; }
+.logo-atomo { height: 66px; width: auto; animation: gira 14s linear infinite; filter: drop-shadow(0 4px 8px rgba(0, 0, 0, .35)); }
+.logo-texto { height: 56px; width: auto; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .3)); }
+.contato-logo .logo-atomo { height: 96px; } .contato-logo .logo-texto { height: 82px; }
+.rodape-logo .logo-atomo { height: 72px; } .rodape-logo .logo-texto { height: 60px; }
+@media (max-width: 900px) { .logo-atomo { height: 50px; } .logo-texto { height: 42px; } }
+@media (max-width: 400px) { .logo-atomo { height: 44px; } .logo-texto { height: 36px; } }
+
+/* autorizadas: logo oficial + melhores marcas */
+.autorizada { flex-direction: column; gap: 26px; }
+.autorizada > .autorizada-titulo, .autorizada > .marcas { align-self: center; }
+.autorizada { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; column-gap: 40px; row-gap: 28px; }
+.marca-img { width: 170px; height: 48px; object-fit: contain; }
+.melhores { grid-column: 1 / -1; border-top: 1px solid #e6e7ec; padding-top: 24px; text-align: center; }
+.melhores p { font-size: 14px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--texto); margin-bottom: 16px; }
+.melhores-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 18px 46px; }
+.melhores-logos img { height: 40px; width: auto; filter: grayscale(1); opacity: .7; transition: filter .3s, opacity .3s, transform .3s; mix-blend-mode: multiply; }
+.melhores-logos img:hover { filter: none; opacity: 1; transform: scale(1.06); }
+
+/* loja */
+.loja-grade { max-width: 1240px; margin: 50px auto 0; display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px; }
+.loja-foto { overflow: hidden; box-shadow: 0 20px 50px rgba(11, 37, 80, .15); }
+.loja-foto img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s; }
+.loja-foto:hover img { transform: scale(1.04); }
+.loja-mapa { display: flex; flex-direction: column; background: var(--cinza); }
+.loja-mapa iframe { width: 100%; height: 300px; border: 0; display: block; }
+.loja-info { padding: 26px 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px 24px; }
+.loja-info b { display: block; font-family: var(--titulo); font-size: 15px; color: var(--navy); margin-bottom: 6px; }
+.loja-info span { font-size: 15px; line-height: 1.5; color: var(--texto); }
+.loja-info a:not(.btn) { text-decoration: underline; text-underline-offset: 3px; }
+.loja-info .btn { grid-column: 2; align-self: end; justify-self: start; }
+
+/* rodapé com 4 colunas */
+.rodape { grid-template-columns: 1.5fr 1fr 1.3fr 1fr; }
+.rodape-sub { font-size: 12.5px !important; text-transform: uppercase; letter-spacing: .08em; color: rgba(255, 255, 255, .55) !important; margin: 10px 0 4px !important; }
+@media (max-width: 900px) {
+  .autorizada { grid-template-columns: 1fr; }
+  .loja-grade { grid-template-columns: 1fr; }
+  .loja-info { grid-template-columns: 1fr; }
+  .loja-info .btn { grid-column: 1; }
+  .rodape { grid-template-columns: 1fr 1fr; }
+  .rodape-col:first-child { grid-column: 1 / -1; }
+  .melhores-logos img { height: 30px; }
+}
+
+/* fachada inteira + logo do rodapé numa linha */
+.loja-foto { background: #0a1a4a; display: flex; align-items: center; }
+.loja-foto img { height: auto; object-fit: contain; }
+.logo-novo { flex-wrap: nowrap; }
+.rodape-logo .logo-atomo { height: 58px; } .rodape-logo .logo-texto { height: 48px; }
+.rodape-col .logo-novo { display: flex !important; margin: 0 !important; }

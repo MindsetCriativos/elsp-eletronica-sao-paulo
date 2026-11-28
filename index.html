@@ -17,12 +17,13 @@
 <!-- ============ TOPO ============ -->
 <header class="topo" id="topoBar">
   <a href="#inicio" class="logo" aria-label="ELSP Eletrônica São Paulo">
-    <img class="logo-img" src="assets/logo-elsp.png" alt="ELSP Eletrônica São Paulo · Assistência técnica especializada · desde 1977" width="581" height="180">
+    <span class="logo-novo"><img class="logo-atomo" src="assets/logo-atomo.png" alt="" width="182" height="200"><img class="logo-texto" src="assets/logo-texto.png" alt="ELSP Eletrônica São Paulo · Assistência técnica especializada · desde 1977" width="459" height="200"></span>
   </a>
   <nav class="menu" id="menu">
     <a href="#institucional">Institucional</a>
     <a href="#solucoes">Soluções</a>
     <a href="#equipamentos">Equipamentos</a>
+    <a href="#loja">Nossa loja</a>
     <a href="#contato">Contato</a>
   </nav>
   <div class="topo-botoes">
@@ -59,13 +60,24 @@
   <p class="autorizada-titulo"><svg viewBox="0 0 24 24"><path d="M12 2l7 3v6c0 5-3 8.5-7 11-4-2.5-7-6-7-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Assistência técnica <b>autorizada</b></p>
   <div class="marcas">
     <a class="marca" href="https://www.instagram.com/philipsaudioevideo/" target="_blank" rel="noopener" aria-label="Philips Áudio e Vídeo">
-      <svg class="marca-logo" viewBox="0 0 240 60"><text x="120" y="42" text-anchor="middle" font-family="'Archivo Black','Arial Black',sans-serif" font-size="38" letter-spacing="4" fill="#0e5fd8">PHILIPS</text></svg>
+      <img class="marca-img" src="assets/marcas/philips-logo-240x87.webp" alt="Philips">
       <span>Áudio e Vídeo</span>
     </a>
     <a class="marca" href="https://www.instagram.com/aocgamingbr/" target="_blank" rel="noopener" aria-label="AOC Gaming">
       <svg class="marca-logo" viewBox="0 0 240 60"><text x="116" y="44" text-anchor="end" font-family="'Archivo Black','Arial Black',sans-serif" font-size="42" letter-spacing="1" fill="#111">AOC</text><rect x="124" y="16" width="4" height="30" fill="#e10600"/><text x="136" y="40" font-family="'Archivo Black','Arial Black',sans-serif" font-size="20" letter-spacing="3" fill="#e10600">GAMING</text></svg>
       <span>Monitores gamer</span>
     </a>
+  </div>
+  <div class="melhores">
+    <p>Trabalhamos com as melhores marcas do mercado</p>
+    <div class="melhores-logos">
+      <img src="assets/marcas/lg-logo-240x104.webp" alt="LG" loading="lazy">
+      <img src="assets/marcas/samsung-logo-240x90.webp" alt="Samsung" loading="lazy">
+      <img src="assets/marcas/philips-logo-240x87.webp" alt="Philips" loading="lazy">
+      <img src="assets/marcas/philco-logo-1-240x87.webp" alt="Sony" loading="lazy">
+      <img src="assets/marcas/philco-logo-240x87.webp" alt="Philco" loading="lazy">
+      <img src="assets/marcas/jbl-logo-240x128.webp" alt="JBL" loading="lazy">
+    </div>
   </div>
 </section>
 
@@ -148,6 +160,26 @@
   </div>
 </section>
 
+<!-- ============ LOJA ============ -->
+<section class="secao loja" id="loja">
+  <div class="linha-rotulo">
+    <p class="rotulo revela">Nossa loja</p>
+    <div class="texto-grande revela"><p>Venha conhecer a ELSP em Rio Claro. Estamos no Centro, na Av. 12, esquina com a Rua 24.</p></div>
+  </div>
+  <div class="loja-grade">
+    <figure class="loja-foto revela"><img src="assets/fotos/fachada.jpg" alt="Fachada e interior da loja ELSP Eletrônica São Paulo em Rio Claro" loading="lazy"></figure>
+    <div class="loja-mapa revela">
+      <iframe title="Mapa da ELSP Eletrônica São Paulo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3688.583802595517!2d-47.58311162572594!3d-22.407042220200005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c7db1dea5c8de9%3A0xb0e9134d6801ef66!2sAv.%2012%2C%202236%20-%20Centro%2C%20Rio%20Claro%20-%20SP%2C%2013503-019!5e0!3m2!1spt-BR!2sbr!4v1702131632900!5m2!1spt-BR!2sbr" allowfullscreen></iframe>
+      <div class="loja-info">
+        <div><b>Endereço</b><span>Av. 12, 2236 – Centro<br>CEP 13503-019 · Rio Claro – SP</span></div>
+        <div><b>Funcionamento</b><span>Segunda a sexta<br>8h às 11h · 13h às 17h</span></div>
+        <div><b>Telefones</b><span><a href="tel:+551935349350">(19) 3534-9350</a><br><a href="#" class="link-zap">(19) 98128-0141</a></span></div>
+        <a class="btn btn-navy" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+12%2C+2236+-+Centro%2C+Rio+Claro+-+SP%2C+13503-019" target="_blank" rel="noopener">Como chegar <span class="seta">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CONTATO ============ -->
 <section class="contato" id="contato">
   <img class="contato-foto" src="assets/fotos/f2-banner.jpg" alt="">
@@ -159,9 +191,9 @@
         <li><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><a href="#" class="link-zap">(19) 98128-0141</a></li>
         <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:eletronica.saopaulo@yahoo.com.br">eletronica.saopaulo@yahoo.com.br</a></li>
         <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg><a href="https://www.instagram.com/eletronicasaopaulo.rc/" target="_blank" rel="noopener">@eletronicasaopaulo.rc</a></li>
-        <li><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Av+12+2236+Jardim+S%C3%A3o+Paulo+Rio+Claro+SP" target="_blank" rel="noopener">Av. 12, esquina com a Rua 24, 2236<br>Jardim São Paulo · Rio Claro – SP</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+12%2C+2236+-+Centro%2C+Rio+Claro+-+SP%2C+13503-019" target="_blank" rel="noopener">Av. 12, 2236 (esquina com a Rua 24) – Centro<br>CEP 13503-019 · Rio Claro – SP</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+551935349350">(19) 3534-9350</a></li>
       </ul>
-      <iframe class="mapa" title="Mapa da ELSP Eletrônica São Paulo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av+12+2236+Jardim+S%C3%A3o+Paulo+Rio+Claro+SP&amp;output=embed"></iframe>
     </div>
     <form class="form revela" id="formOrc">
       <h3>Envie uma mensagem para nossa equipe</h3>
@@ -213,15 +245,24 @@
     <p>Assistência técnica especializada em equipamentos médicos, veterinários e eletrônicos desde 1977. Autorizada Philips Áudio e Vídeo e AOC Gaming.</p>
   </div>
   <div class="rodape-col">
-    <h4>Links</h4>
-    <a href="#institucional">Institucional</a><a href="#solucoes">Soluções</a><a href="#equipamentos">Equipamentos</a><a href="#contato">Contato</a>
+    <h4>Endereço</h4>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+12%2C+2236+-+Centro%2C+Rio+Claro+-+SP%2C+13503-019" target="_blank" rel="noopener">Av. 12, 2236 – Centro<br>CEP 13503-019<br>Rio Claro – SP</a>
   </div>
   <div class="rodape-col">
     <h4>Contato</h4>
-    <a href="#" class="link-zap">WhatsApp (19) 98128-0141</a>
+    <span class="rodape-sub">E-mail</span>
     <a href="mailto:eletronica.saopaulo@yahoo.com.br">eletronica.saopaulo@yahoo.com.br</a>
+    <span class="rodape-sub">Telefones</span>
+    <a href="tel:+551935349350">(19) 3534-9350</a>
+    <a href="#" class="link-zap">(19) 98128-0141</a>
+    <span class="rodape-sub">Redes sociais</span>
     <a href="https://www.instagram.com/eletronicasaopaulo.rc/" target="_blank" rel="noopener">@eletronicasaopaulo.rc</a>
-    <span>Av. 12, esquina com a Rua 24, 2236<br>Jardim São Paulo · Rio Claro – SP</span>
+  </div>
+  <div class="rodape-col">
+    <h4>Funcionamento</h4>
+    <span>Segunda a sexta</span>
+    <span>8h às 11h</span>
+    <span>13h às 17h</span>
   </div>
   <p class="rodape-copy">Todos os direitos reservados · ELSP Eletrônica São Paulo © <span id="ano"></span></p>
 </footer>
