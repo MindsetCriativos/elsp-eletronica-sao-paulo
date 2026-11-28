@@ -385,3 +385,14 @@ p, li, .loja-info span { text-wrap: pretty; }
 .autorizada { grid-template-columns: 1fr !important; justify-items: center; text-align: center; row-gap: 22px; }
 .autorizada-titulo { justify-content: center; text-align: center; font-size: 20px; }
 .autorizada .marcas { justify-content: center; }
+
+/* topo do celular sem faixa branca + hero mais escuro */
+html { background: #061433; }
+body { background: #fff; }
+.topo { padding-top: max(18px, env(safe-area-inset-top)); }
+.hero-sombra { background: linear-gradient(180deg, rgba(6, 20, 51, .78) 0%, rgba(6, 20, 51, .55) 35%, rgba(6, 20, 51, .72) 62%, rgba(6, 20, 51, .96) 100%), linear-gradient(90deg, rgba(6, 20, 51, .75) 0%, rgba(6, 20, 51, .25) 70%) !important; }
+@media (max-width: 900px) {
+  .hero-sombra { background: linear-gradient(180deg, rgba(6, 20, 51, .85) 0%, rgba(6, 20, 51, .72) 40%, rgba(6, 20, 51, .9) 75%, rgba(6, 20, 51, .97) 100%) !important; }
+  .hero h1, .hero-texto > p { text-shadow: 0 2px 14px rgba(0, 0, 0, .35); }
+  .num.caixa { background: rgba(255, 255, 255, .1); }
+}
