@@ -5,7 +5,7 @@ const WHATSAPP = "";
 const linkZap = (texto) => (WHATSAPP ? `https://wa.me/${WHATSAPP}` : "https://wa.me/") + (texto ? `?text=${encodeURIComponent(texto)}` : "");
 
 // ── logo: copia a do topo para o contato e o rodapé ──
-const logo = document.querySelector(".logo-svg");
+const logo = document.querySelector(".logo-img");
 ["contatoLogo", "rodapeLogo"].forEach((id) => document.getElementById(id).appendChild(logo.cloneNode(true)));
 
 // ── faixa de fotos (duplicada pra rolar sem emenda) ──
@@ -18,8 +18,8 @@ const SOLUCOES = [
   ["Monitores e equipamentos de UTI", "Monitores multiparamétricos, desfibriladores, bombas de infusão e ventiladores de volta ao funcionamento.", "f3-medico"],
   ["Reparo de placas e componentes", "Localizamos e substituímos o componente com defeito em vez de trocar a placa inteira: mais economia para você.", "f7-transdutores"],
   ["Manutenção preventiva e contratos", "Revisões programadas e contratos de manutenção para clínicas e hospitais manterem o parque de equipamentos em dia.", "f5-sala"],
-  ["Odontologia, estética e fisioterapia", "Equipamentos odontológicos, de eletroestimulação, laser e ultrassom terapêutico.", "f6-convexo"],
-  ["Eletrônicos em geral", "Placas, fontes, nobreaks, instrumentos de medição, equipamentos industriais, áudio e vídeo.", "f1-trackball"],
+  ["Equipamentos veterinários", "Ultrassom, monitores e demais aparelhos de clínicas e hospitais veterinários, com o mesmo cuidado dos equipamentos médicos.", "f6-convexo"],
+  ["Eletrônicos em geral", "TVs, som, rádios, fones e telefones, além de placas, fontes, nobreaks e instrumentos. Autorizada Philips Áudio e Vídeo e AOC Gaming.", "f1-trackball"],
 ];
 const acordeao = document.getElementById("acordeao");
 acordeao.innerHTML = SOLUCOES.map(([t, d, f], i) => `
