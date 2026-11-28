@@ -396,3 +396,8 @@ body { background: #fff; }
   .hero h1, .hero-texto > p { text-shadow: 0 2px 14px rgba(0, 0, 0, .35); }
   .num.caixa { background: rgba(255, 255, 255, .1); }
 }
+
+/* fundo da página azul (sem branco ao puxar a tela / atrás da barra do iPhone); seções claras com fundo próprio */
+html, body { background: #061433 !important; }
+.secao, .fotos-faixa, .autorizada, #duvidas, .loja { background-color: #fff; }
+.secao-cinza { background-color: var(--cinza) !important; }
